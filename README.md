@@ -8,7 +8,7 @@ One brutally honest, single plain-text line for a "Restart Required" popup that 
 
 ## Entry
 
-> Restart required to finish this update. Save your work now - unsaved changes will be lost. No, it couldn't wait until you were done.
+> Restart required now. Save your work before this update closes everything - it will not wait until you are done, sorry.
 
 ## Run
 
